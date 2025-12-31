@@ -1,0 +1,379 @@
+.container {
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.nav {
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+}
+
+.loading,
+.notFound {
+  text-align: center;
+  color: var(--color-muted);
+  padding: 4rem 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.backLink {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  background: var(--color-accent);
+  color: white;
+  border-radius: 2px;
+  font-family: var(--font-sans);
+}
+
+.article {
+  max-width: 800px;
+  margin: 0 auto 4rem;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.header {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.categories {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.category {
+  padding: 0.4rem 1rem;
+  background: var(--color-accent);
+  color: white;
+  border-radius: 20px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.date {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  margin-bottom: 1rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.header h1 {
+  margin-bottom: 0.8rem;
+}
+
+.meta {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  font-family: var(--font-sans);
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.author {
+  font-weight: 500;
+}
+
+.content {
+  font-size: 1.1rem;
+  line-height: 1.9;
+}
+
+.content h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.content h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.8rem;
+}
+
+.content p {
+  margin-bottom: 1.5rem;
+}
+
+.content ul,
+.content ol {
+  margin-bottom: 1.5rem;
+  padding-left: 2rem;
+}
+
+.content li {
+  margin-bottom: 0.5rem;
+}
+
+.content blockquote {
+  margin: 2rem 0;
+  padding-left: 2rem;
+  border-left: 3px solid var(--color-accent);
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+.content code {
+  background: #f5f5f0;
+  padding: 0.2rem 0.4rem;
+  border-radius: 2px;
+  font-size: 0.9em;
+  font-family: 'Courier New', monospace;
+}
+
+.content pre {
+  background: #f5f5f0;
+  padding: 1.5rem;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
+}
+
+.content pre code {
+  background: none;
+  padding: 0;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  margin: 2rem 0;
+}
+
+.tag {
+  padding: 0.5rem 1.2rem;
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.tag:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.shareSection {
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.shareSection h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.shareButtons {
+  display: flex;
+  gap: 1rem;
+}
+
+.shareBtn {
+  padding: 0.7rem 1.5rem;
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.shareBtn:hover {
+  background: var(--color-accent);
+  color: white;
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.commentsSection {
+  max-width: 800px;
+  margin: 0 auto;
+  padding-top: 3rem;
+}
+
+.commentsSection h2 {
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+}
+
+.commentForm {
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.adminToggle {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.toggleBtn {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.toggleBtn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.adminPassword {
+  background: #fffbf0 !important;
+  border: 2px solid #ffd700 !important;
+}
+
+.submitBtn {
+  align-self: flex-start;
+  padding: 0.8rem 2rem;
+  background: var(--color-accent);
+  color: white;
+  border-radius: 2px;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+.submitBtn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.commentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.noComments {
+  text-align: center;
+  color: var(--color-muted);
+  padding: 3rem 0;
+  font-style: italic;
+}
+
+.comment {
+  padding: 1.5rem;
+  background: #f9f9f7;
+  border-radius: 4px;
+  border-left: 3px solid var(--color-accent);
+}
+
+.adminComment {
+  background: linear-gradient(135deg, #fff9e6 0%, #fff5cc 100%);
+  border-left: 3px solid #ffd700;
+}
+
+.commentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.8rem;
+  font-family: var(--font-sans);
+}
+
+.commentHeader strong {
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.adminBadge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  background: #ffd700;
+  color: #1a1a1a;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.commentHeader time {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.comment p {
+  line-height: 1.7;
+}
+
+.commentHtml {
+  line-height: 1.7;
+}
+
+.commentHtml b,
+.commentHtml strong {
+  font-weight: 600;
+}
+
+.commentHtml i,
+.commentHtml em {
+  font-style: italic;
+}
+
+.commentHtml a {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.commentHtml ul,
+.commentHtml ol {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1.5rem;
+  }
+  
+  .header {
+    margin-bottom: 2rem;
+  }
+  
+  .content {
+    font-size: 1rem;
+  }
+  
+  .shareButtons {
+    flex-wrap: wrap;
+  }
+  
+  .shareBtn {
+    flex: 1;
+    min-width: 120px;
+  }
+  
+  .commentsSection {
+    padding-top: 2rem;
+  }
+}
